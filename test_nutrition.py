@@ -25,7 +25,7 @@ N_nutr = 3 #nb d'elements nutritionnels de base
 #les besoins nutritifs requis pour conserver un degre de maitrise egal a 1
 #les cles sont les indices des capacites dans self.stat
 global capacites_speciales
-capacites_speciales = {0:("deplacement",[2,1,1]),1:("carnivore",[3,2,2]),2:("taille",[1,2,1]),3:("veneneux",[1,1,3]),4:("imm_poison",[2,2,1]),5:("perception",[2,3,1])}
+capacites_speciales = {0: ("deplacement", [2,1,1]), 1: ("carnivore", [3,2,2]), 2: ("taille", [1,2,1]), 3: ("veneneux", [1,1,3]), 4: ("imm_poison", [2,2,1]), 5: ("perception", [2,3,1])}
 
 def single_besoin(bes_elem,deg):
 	#renvoie les besoins nutritifs associes aux besoins elementaires bes_elem et au degre de maitrise deg
